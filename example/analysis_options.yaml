@@ -1,5 +1,12 @@
 include: ../analysis_options.yaml
 
+analyzer:
+  errors:
+    # Newer Flutter versions deprecate `package:flutter/material.dart` in favor of `material_ui`,
+    # which requires Flutter 3.47. Remove this when the plugin's minimum Flutter version is 3.47
+    # or later and the example uses `material_ui`.
+    deprecated_member_use: ignore
+
 linter:
   rules:
     # The example app is not a public API.
