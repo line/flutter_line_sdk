@@ -1,8 +1,13 @@
-## Unreleased
+## 3.0.1
 
 ### Changed
 
-* iOS: use `normal` as the default bot prompt value when `LoginOption` is omitted, matching Android. As a result, `LoginResult.isFriendshipStatusChanged` may contain friendship status change information returned by the LINE Platform.
+* Android: upgrade LINE SDK Android from 5.11.1 to 5.14.0. This includes a fix for a crash related to Android Keystore, and improves the handling of access token storage failures. [#158](https://github.com/line/flutter_line_sdk/pull/158)
+
+### Fixed
+
+* iOS: use `normal` as the default bot prompt value when `LoginOption` is omitted, matching Android. As a result, `LoginResult.isFriendshipStatusChanged` may contain friendship status change information returned by the LINE Platform. [#154](https://github.com/line/flutter_line_sdk/issues/154) [#155](https://github.com/line/flutter_line_sdk/pull/155)
+* Android: fix the `expires_in` value missing from the result of `verifyAccessToken`. [#156](https://github.com/line/flutter_line_sdk/issues/156) [#157](https://github.com/line/flutter_line_sdk/pull/157)
 
 ## 3.0.0
 
