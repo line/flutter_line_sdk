@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_line_sdk/flutter_line_sdk.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../theme.dart';
 import '../widget/user_info_widget.dart';

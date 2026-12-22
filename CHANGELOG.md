@@ -1,3 +1,9 @@
+## Unreleased
+
+### Changed
+
+* Require Flutter 3.47.0 / Dart 3.13.0 or later. [#162](https://github.com/line/flutter_line_sdk/pull/162)
+
 ## 3.0.1
 
 ### Changed

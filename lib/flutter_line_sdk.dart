@@ -44,6 +44,7 @@ library;
 
 import 'dart:async';
 import 'dart:convert';
+
 import 'package:flutter/services.dart';
 
 part 'src/line_sdk.dart';

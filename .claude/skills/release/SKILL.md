@@ -24,6 +24,7 @@ Before starting, verify:
 3. Read the current version from `pubspec.yaml` (line starting with `version:`).
 4. Read the latest git tag (`git describe --tags --abbrev=0`).
 5. Confirm the new version is greater than the current version.
+6. The latest `build` run on `master` passed for the current `HEAD` (`gh run list -R line/flutter_line_sdk --workflow build.yml --branch master --limit 1 --json headSha,status,conclusion,url`). CI uses the latest stable Flutter, which can be newer than the local version. If the run is not successful, show the failure to the user and stop.
 
 ## Step 1: Generate Changelog Entry
 
